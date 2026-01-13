@@ -2,8 +2,8 @@
 # ピルタランド大憲章
 
 ## Preamble / 前文
-We, the people of the Piltaland Federated States, seeking the harmony and mutual prosperity of our sovereign states and cultures, do hereby establish this Grand Charter to ensure a lasting union and cooperation.
-我ら比留多連合国家の人民は、諸主権国家および諸文化の調和と互恵を希求し、永続的な結束と協力を確かなものとするため、ここにこの大憲章を確定する。
+We, the people of the Piltaland, seeking the harmony and mutual prosperity of our sovereign states and cultures, do hereby establish this Grand Charter to ensure a lasting union and cooperation.
+我らピルタランドの人民は、諸主権国家および諸文化の調和と互恵を希求し、永続的な結束と協力を確かなものとするため、ここにこの大憲章を確定する。
 
 ---
 
